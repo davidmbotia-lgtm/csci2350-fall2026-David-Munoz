@@ -22,7 +22,7 @@ std::size_t findItem(const std::vector<Item>& items, std::string name)
     throw std::runtime_error("No item named " + name);
 }
 
-// ---------- Task B ----------
+// Task B 
 
 std::vector<Item> loadStock(std::string fileName)
 {
@@ -33,7 +33,7 @@ std::vector<Item> loadStock(std::string fileName)
     std::vector<Item> items;
 
     std::string line;
-    std::getline(inFile, line);   // header line: read it and do not use it
+    std::getline(inFile, line);   // header line read it and do not use it
 
     while (std::getline(inFile, line))
     {
@@ -59,7 +59,7 @@ void printStock(const std::vector<Item>& items)
     std::cout << "Low items: " << lowCount << "\n";
 }
 
-// ---------- Task C ----------
+//  Task C 
 
 int applySales(std::vector<Item>& items, std::string fileName)
 {
@@ -68,7 +68,7 @@ int applySales(std::vector<Item>& items, std::string fileName)
         throw std::runtime_error("Cannot open " + fileName);
 
     std::string line;
-    std::getline(inFile, line);   // header line: skip it
+    std::getline(inFile, line);   // header line skip it
     int count = 0;
 
     while (std::getline(inFile, line))
