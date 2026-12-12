@@ -1,4 +1,4 @@
-// CSCI 2350 - Assignment 4 - Tasks B and C
+// CSCI 2350 Assignment 4 
 // Name: David Munoz Botia
 // findItem is supplied. You write loadStock, printStock, and applySales.
 #include <cstddef>
