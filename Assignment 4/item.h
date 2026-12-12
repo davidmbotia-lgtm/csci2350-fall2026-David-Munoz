@@ -1,4 +1,4 @@
-// CSCI 2350 - Assignment 4 - Task A
+// CSCI 2350  Assignment 4 
 // Name: David Munoz Botia
 // class Item: one product at the CS Club snack stand.
 // Write each member function inside the class. Run make 1 to check.
